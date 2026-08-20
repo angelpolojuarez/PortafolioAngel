@@ -35,7 +35,7 @@
             transition: all 0.3s;
         }
 
-        /* Capa de imagen de fondo con dos imágenes en degradado */
+        /* Capa de imagen de fondo con tres imágenes */
         .portfolio-card::before {
             content: "";
             position: absolute;
@@ -43,10 +43,11 @@
             background-image: 
                 linear-gradient(135deg, rgba(10, 42, 74, 0.7) 0%, rgba(18, 58, 96, 0.5) 100%),
                 url('img/killua-1.jpg'),
-                url('img/killua-2.jpg');
-            background-size: cover, cover, cover;
-            background-position: center, 0% 50%, 100% 50%;
-            background-blend-mode: overlay, normal, normal;
+                url('img/killua-2.jpg'),
+                url('https://mir-s3-cdn-cf.behance.net/projects/404/e26bd4251767471.Y3JvcCwxNzE3LDEzNDMsMzkxLDA.jpeg');
+            background-size: cover, cover, cover, cover;
+            background-position: center, 0% 50%, 100% 50%, center;
+            background-blend-mode: overlay, normal, normal, normal;
             opacity: 0.25;
             z-index: 0;
             border-radius: 48px;
@@ -272,6 +273,7 @@
                         y datos.
                     </p>
                 </div>
+
                 <div class="card-info">
                     <h3>📚 Mi carrera</h3>
                     <p>
@@ -281,6 +283,7 @@
                         Mi objetivo es crecer como <strong>arquitecto de software</strong>, 
                         construyendo sistemas robustos y escalables que marquen la diferencia.
                     </p>
+
                     <div class="badge-skills">
                         <span>HTML/CSS</span>
                         <span>JavaScript</span>
